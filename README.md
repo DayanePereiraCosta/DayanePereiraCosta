@@ -49,9 +49,9 @@ Atualmente, estou aprofundando meus conhecimentos em soluções de atendimento n
 
 ### ☁️ Cloud Computing & AWS
 
-- [Aurora Financeira](LINK_DO_REPOSITORIO) — Projeto pessoal de atendimento financeiro inteligente com Inteligência Artificial, Amazon Connect, Amazon Lex, AWS Lambda, Supabase e Amazon SES.
+- [URA/Chat Demo](https://github.com/DayanePereiraCosta/ura-financeira-demo) — Projeto pessoal - Solução omnichannel de atendimento financeiro que integra URA por voz e chat com Amazon Connect, Lex e AWS Lambda, permitindo automatizar solicitações, integrar dados e encaminhar clientes para atendimento humano com contexto compartilhado.
+- [Aurora Financeira](https://github.com/DayanePereiraCosta/site-demo-modopiloto) — Projeto pessoal - Plataforma demonstrativa de atendimento financeiro inteligente que integra Inteligência Artificial e serviços AWS para interpretar solicitações em linguagem natural, automatizar processos e oferecer atendimento digital por meio de chat.
 - [AWS Lambda Web Lab](https://github.com/DayanePereiraCosta/aws-lambda-web-lab) — Projeto pessoal - Laboratório prático envolvendo AWS Lambda e desenvolvimento de soluções em nuvem.
-- [URA/Chat Demo](https://github.com/DayanePereiraCosta/ura-financeira-demo) — Projeto pessoal - Demonstração de uma solução de URA (Unidade de Resposta Audível) e CHAT dentro do site.
 
 ### 💻 Desenvolvimento e tecnologia
 
