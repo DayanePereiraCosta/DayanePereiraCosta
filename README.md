@@ -6,7 +6,7 @@
 
 🐍 Desenvolvendo minhas habilidades em Python, SQL e automação.
 
-🚀 Gosto de transformar ideias em projetos, resolver problemas e aprender novas tecnologias na prática.
+🌐 Apaixonada por Desenvolvimento Web, Mobile e Front-End, unindo criatividade, tecnologia e experiências digitais.
 
 Atualmente, estou aprofundando meus conhecimentos em soluções de atendimento na nuvem, integrações e desenvolvimento de aplicações.
 
